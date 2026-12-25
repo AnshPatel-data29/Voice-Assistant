@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Jarvis</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#050b14">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050b14;color:#e8f6ff;font:16px system-ui;height:100dvh;display:flex;flex-direction:column;max-width:640px;margin:auto;padding:12px}
+#orb{width:110px;height:110px;flex:none;margin:8px auto 16px;border-radius:50%;border:3px solid #00ffff;background:radial-gradient(#0064ff55,transparent 70%);box-shadow:0 0 30px #00ffff66;cursor:pointer;font-size:36px;color:inherit}
+#orb.on{animation:p .8s infinite alternate}@keyframes p{to{transform:scale(1.15);box-shadow:0 0 60px #00ffff}}
+#chat{flex:1;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.m{padding:9px 13px;border-radius:14px;background:#10263a;max-width:85%;white-space:pre-line}.me{align-self:flex-end;background:#075985}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0;flex:none}
+button.c{background:none;border:1px solid #1e6a8a;color:#9ee;border-radius:20px;padding:6px 12px;white-space:nowrap}
+form{display:flex;gap:6px}input{flex:1;min-width:0;padding:12px;border-radius:10px;border:0;font-size:16px}
+</style></head><body>
+<button id="orb" aria-label="Speak">🎤</button><div id="chat"></div><div id="chips"></div>
+<form id="f"><input id="t" placeholder="Type or tap the mic" autocomplete="off"><button class="c">Send</button></form>
+<script src="app.js"></script></body></html>
