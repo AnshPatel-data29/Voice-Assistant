@@ -10,7 +10,15 @@
 #chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0;flex:none}
 button.c{background:none;border:1px solid #1e6a8a;color:#9ee;border-radius:20px;padding:6px 12px;white-space:nowrap}
 form{display:flex;gap:6px}input{flex:1;min-width:0;padding:12px;border-radius:10px;border:0;font-size:16px}
+#login{position:fixed;inset:0;background:#050b14;z-index:2;display:grid;place-content:center;padding:24px}
+#login[hidden]{display:none}#lf{flex-direction:column;width:min(320px,85vw)}
 </style></head><body>
+<div id="login"><form id="lf"><h2>Jarvis login</h2>
+<input id="email" type="email" placeholder="Email" autocomplete="username">
+<input id="pass" type="password" placeholder="Password" autocomplete="current-password">
+<button class="c">Sign in</button><button class="c" type="button" id="new">Create account</button><p id="msg" role="alert"></p></form></div>
+<button class="c" id="out" hidden style="align-self:flex-end">Log out</button>
 <button id="orb" aria-label="Speak">🎤</button><div id="chat"></div><div id="chips"></div>
 <form id="f"><input id="t" placeholder="Type or tap the mic" autocomplete="off"><button class="c">Send</button></form>
-<script src="app.js"></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="app.js"></script><script src="auth.js"></script></body></html>

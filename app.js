@@ -1,6 +1,6 @@
 const $ = id => document.getElementById(id);
-const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
-const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+let load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
+let save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
 const DAYS = ['sunday','monday','tuesday','wednesday','thursday','friday','saturday'];
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
